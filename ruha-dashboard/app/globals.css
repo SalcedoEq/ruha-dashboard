@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b1220;
+  --card: #131c2e;
+  --border: #1f2a44;
+  --text: #e6ecf5;
+  --muted: #8895b0;
+  --accent: #3b82f6;
+}
+
+html, body { background: var(--bg); color: var(--text); }
